@@ -1,0 +1,7 @@
+# Apache / InfinityFree sozlamalari
+DirectoryIndex index.php index.html
+
+# Maxfiy papka va fayllarga to'g'ridan-to'g'ri kirishni bloklash
+<FilesMatch "\.(sqlite|sql|md|log)$">
+  Require all denied
+</FilesMatch>
