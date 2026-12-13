@@ -1,6 +1,7 @@
 # Samarqand turizm — Dinamik va interaktiv veb tizim (3-mustaqil ish)
 
 **Talaba:** Itolmasov Samir (ATT 304-guruh, SamDU)  
+**Onlayn sayt:** http://samarqand-turizm.42web.io  
 **Texnologiyalar:** PHP 8+, PDO (MySQL / SQLite), HTML5, CSS3, JavaScript (ES6), AJAX (Fetch API)
 
 ## Amalga oshirilgan talablar

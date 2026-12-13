@@ -29,6 +29,11 @@ function db(): PDO
     } else {
         $dsn = 'mysql:host=' . DB_HOST . ';dbname=' . DB_NAME . ';charset=utf8mb4';
         $pdo = new PDO($dsn, DB_USER, DB_PASS, $opts);
+        try {
+            $pdo->query('SELECT 1 FROM joylar LIMIT 1');
+        } catch (PDOException $e) {
+            bazani_yaratish($pdo, 'mysql');
+        }
     }
     return $pdo;
 }
