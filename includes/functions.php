@@ -11,7 +11,8 @@ if (session_status() === PHP_SESSION_NONE) {
         'path'     => '/',
         'httponly' => true,      // JavaScript kukini o'qiy olmaydi (XSS'dan himoya)
         'samesite' => 'Lax',     // CSRF xavfini kamaytiradi
-        'secure'   => !empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off',
+        'secure'   => (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+                      || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https'),
     ]);
     session_name('SAMARQAND_SID');
     session_start();
